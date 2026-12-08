@@ -35,8 +35,4 @@ elif comp_coin > plyr_coin:
   print("comp win!")
   print("comp total coin: ", comp_coin)
 else:
-  print("match tie")
-        
-  
-    
-    
+  print("match tie") 
